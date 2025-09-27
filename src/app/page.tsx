@@ -1,73 +1,28 @@
-"use client";
+import { Button } from '@/components/ui/button';
+import Header from '@/components/ui/Heder'
+import { navLinksPublic } from "@/lib/constants";
+import logo from "@/../assets/foco-logo.jpeg";
+import Image from "next/image";
+import Footer from '@/components/ui/Footer';
 
-import { useSession } from "next-auth/react";
-import Link from "next/link";
-
-export default function Home() {
-  const { data: session, status } = useSession();
-
+export default function landingPage() {
   return (
-    <main>
-      <div className='bg-black h-screen w-screen text-white p-8'>
-        <h1 className='text-3xl font-bold mb-8'>Base Next.js Project</h1>
-
-        <div className='space-y-4'>
-          <div className='bg-gray-800 p-4 rounded-lg'>
-            <h2 className='text-xl font-semibold mb-2'>Status da Autenticação:</h2>
-            {status === "loading" && <p>Carregando...</p>}
-            {status === "authenticated" && session && (
-              <div>
-                <p className='text-green-400'>✅ Logado como: {session.user?.name}</p>
-                <p className='text-sm text-gray-300'>{session.user?.email}</p>
-              </div>
-            )}
-            {status === "unauthenticated" && <p className='text-red-400'>❌ Não logado</p>}
-          </div>
-
-          <div className='space-x-4'>
-            <Link
-              href='/login'
-              className='bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 inline-block'
-            >
-              Login
-            </Link>
-
-            <Link
-              href='/admin'
-              className='bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 inline-block'
-            >
-              Área Admin (Protegida)
-            </Link>
-          </div>
-
-          <div className='bg-gray-800 p-4 rounded-lg mt-8'>
-            <h2 className='text-xl font-semibold mb-2'>Como testar:</h2>
-            <ol className='list-decimal list-inside space-y-2 text-sm'>
-              <li>
-                Configure as variáveis de ambiente no <code>.env.local</code>
-              </li>
-              <li>
-                Execute <code>pnpm run db</code> para iniciar o JSON Server
-              </li>
-              <li>
-                Execute <code>pnpm run dev:json</code> para usar JSON Server
-              </li>
-              <li>Clique em &ldquo;Login&rdquo; e faça login com GitHub</li>
-              <li>Acesse a &ldquo;Área Admin&rdquo; para ver dados da sessão</li>
-              <li>
-                Verifique os dados em{" "}
-                <a
-                  href='http://localhost:3001/users'
-                  target='_blank'
-                  className='text-blue-400 underline'
-                >
-                  http://localhost:3001/users
-                </a>
-              </li>
-            </ol>
-          </div>
+    <div className='w-1/2 mx-auto'>
+      <Header navLinksList={navLinksPublic} />
+      <div className='flex flex-col md:flex-row items-center justify-center gap-8 mt-20'>
+        <div className='flex flex-col gap-4'>
+          
+      <h1 className="text-3xl font-bold lg:text-5xl">Faz Os COrres</h1>
+      <p>
+        Faz Os COrres é uma rede social focada em serviços e relações profissionais e sem deixar de
+        lado o fator humano. Entre para a comunidade e dê o FOCO que você precisava na sua carreira.
+      </p>
+      <Button>Entrar para o Beta</Button>
         </div>
+        <Image src={logo} alt='Logomarca de Faz os Corres' width={320} className='p-2' />
       </div>
-    </main>
+      <Footer/>
+    </div>
   );
 }
+

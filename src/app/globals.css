@@ -41,7 +41,19 @@
 }
 
 :root {
+  /* Suas cores personalizadas */
+ --primary: 229 56% 75%;  /* H S L sem vírgulas */
+  --secondary-1: 265 48% 82%;
+  --text: 0 0% 40%;
+  --background: 229 67% 94%;
+  --dark: 235 17% 12%;
+  --error: #D75847;
+  --alert: #FFC945;
+  --alternative: #5C3BA1;
+
   --radius: 0.625rem;
+  
+  /* Cores do shadcn/ui */
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);

@@ -1,0 +1,9 @@
+
+
+export default function Footer (){
+ 
+    return (
+      <div className="bg-error mx-8 w-full h-full rounded-t-3xl">Footer</div>
+    )
+  
+}
