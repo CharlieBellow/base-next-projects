@@ -2,8 +2,8 @@ import type { NextAuthOptions } from "next-auth";
 import GitHub from "next-auth/providers/github";
 
 // Use json-server adapter in development for testing
-const useJsonServer =
-  process.env.NODE_ENV === "development" && process.env.USE_JSON_SERVER === "true";
+// const useJsonServer =
+//   process.env.NODE_ENV === "development" && process.env.USE_JSON_SERVER === "true";
 
 export const authOptions: NextAuthOptions = {
   providers: [
