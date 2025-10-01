@@ -12,7 +12,7 @@ try {
   sql = neon(process.env.DATABASE_URL!);
   // eslint-disable no-console
   // console.log("Conexão com o Neon (SQL object) criada com sucesso.")
-} catch (error) {
+} catch {
   // eslint-disable no-console
   // console.error("ERRO CRÍTICO AO CRIAR A CONEXÃO COM O NEON:", error);
   throw new Error("Não foi possível conectar ao banco de dados.");
