@@ -1,8 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
 @import "tailwindcss";
 
 @custom-variant dark (&:is(.dark *));
 
+@theme {
+  fontFamily: {
+    sansation: ['Sansation', 'sans-serif'],
+  }
+}
+
 @theme inline {
+
   --color-primaria: #9EABE2;
   --color-secundaria: #CABBE9;
   --color-text: #666666;
