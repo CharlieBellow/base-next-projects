@@ -14,9 +14,6 @@ export default [
     plugins: {
       "@next/next": nextPlugin,
       react: pluginReact,
-      
-
-      
     },
 
     rules: {
@@ -25,6 +22,22 @@ export default [
 
       // Se você estiver usando o App Router e quiser as regras de Core Web Vitals, descomente a linha abaixo:
       // ...nextPlugin.configs['core-web-vitals'].rules,
+
+     
+    
+      "tailwindcss/no-custom-classname": "off",
+      "react/jsx-boolean-value": ["error", "never"],
+      "no-console": "warn",
+      "react/jsx-curly-brace-presence": [
+        "error",
+        {
+          props: "never",
+          children: "never",
+        },
+      ],
+      "no-unused-vars": "off",
+      "react/self-closing-comp": "error",
+      
     },
     languageOptions: {
       parserOptions: {
@@ -72,12 +85,16 @@ export default [
       "no-console": "warn",
       "react/jsx-no-target-blank": "off",
       "react/prop-types": "off",
-      
     },
 
     settings: {
       react: {
         version: "detect",
+      },
+
+      tailwindcss: {
+        calles: ["className", "cn", "clsx"],
+        config: "tailwind.config.js",
       },
     },
   },

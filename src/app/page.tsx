@@ -6,6 +6,8 @@ import Header from "@/components/ui/Heder";
 import { navLinksPublic } from "@/lib/constants";
 import Image from "next/image";
 import { Content } from "./components/Content";
+import { SignInBeta } from "@/app/components/SignInBeta";
+import { Faq } from "@/app/components/Faq";
 
 export default function landingPage() {
   return (
@@ -25,14 +27,19 @@ export default function landingPage() {
       </div>
 
       <Content />
+      <div className="w-full items-center justify-center flex">print das telas
+
       <Image
-        src={""}
+        src=""
         alt='print das telas do Faz os Corres'
         width={320}
         className='p-2 justify-items-center'
-      />
+        />
+        </div>
 
       <InfoCards />
+      <SignInBeta />
+      <Faq />
       <Footer />
     </div>
   );
