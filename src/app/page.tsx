@@ -12,7 +12,7 @@ import { Content } from "./components/Content";
 
 export default function landingPage() {
   return (
-    <div className='w-1/2 mx-auto'>
+    <div className='lg:w-1/2 lg:mx-auto mx-4'>
       <Header navLinksList={navLinksPublic} />
       <div className='flex flex-col md:flex-row items-center justify-center gap-8 mt-20'>
         <div className='flex flex-col gap-4'>
@@ -23,7 +23,7 @@ export default function landingPage() {
             carreira.
           </p>
 
-          <Button className='w-1/4 p-6 hover:bg-fundo hover:text-black'>Entrar para o Beta</Button>
+          <Button className='w-1/2 p-6 hover:bg-fundo hover:text-black'>Entrar para o Beta</Button>
         </div>
         <Image src={logo} alt='Logomarca de Faz os Corres' width={320} className='p-2' />
       </div>
