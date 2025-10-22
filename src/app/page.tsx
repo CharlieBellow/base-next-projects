@@ -1,13 +1,14 @@
 import logo from "@/../assets/foco-logo.jpeg";
+import telas from "@/../assets/telas.png";
+import { Faq } from "@/app/components/Faq";
 import { InfoCards } from "@/app/components/InfoCards";
+import { SignInBeta } from "@/app/components/SignInBeta";
 import { Button } from "@/components/ui/button";
 import Footer from "@/components/ui/Footer";
 import Header from "@/components/ui/Heder";
 import { navLinksPublic } from "@/lib/constants";
 import Image from "next/image";
 import { Content } from "./components/Content";
-import { SignInBeta } from "@/app/components/SignInBeta";
-import { Faq } from "@/app/components/Faq";
 
 export default function landingPage() {
   return (
@@ -21,21 +22,21 @@ export default function landingPage() {
             de lado o fator humano. Entre para a comunidade e dê o FOCO que você precisava na sua
             carreira.
           </p>
-          <Button>Entrar para o Beta</Button>
+
+          <Button className='w-1/4 p-6 hover:bg-fundo hover:text-black'>Entrar para o Beta</Button>
         </div>
         <Image src={logo} alt='Logomarca de Faz os Corres' width={320} className='p-2' />
       </div>
 
       <Content />
-      <div className="w-full items-center justify-center flex">print das telas
-
-      <Image
-        src=""
-        alt='print das telas do Faz os Corres'
-        width={320}
-        className='p-2 justify-items-center'
+      <div className='w-full items-center justify-center flex rounded-lg'>
+        <Image
+          src={telas}
+          alt='print das telas do Faz os Corres'
+          width={500}
+          className='p-2 justify-items-center w-full rounded'
         />
-        </div>
+      </div>
 
       <InfoCards />
       <SignInBeta />

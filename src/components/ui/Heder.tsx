@@ -1,5 +1,5 @@
 "use client";
-import logo from "@/../assets/foco-logo.jpeg";
+import logo from "@/../assets/logo/path230-3.svg";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import Image from "next/image";
 
@@ -13,7 +13,7 @@ export default function Header({ navLinksList }: { navLinksList: NavLink }) {
   return (
     <div className='relative z-[999] flex items-center justify-between p-4  '>
       <Link href='/'>
-        <Image src={logo} alt='Logomarca de Charlie' width={120} className='p-2' />
+        <Image src={logo} alt='Logomarca de Charlie' width={80} className='p-2' />
       </Link>
       <nav className='hidden md:block'>
         <ul className='flex flex-row gap-8 text-lg font-light text-text'>
