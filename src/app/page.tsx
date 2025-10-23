@@ -1,4 +1,4 @@
-import logo from "@/../assets/foco-logo.jpeg";
+import logo from "@/../assets/logo-foco.png";
 import telas from "@/../assets/telas.png";
 import { Faq } from "@/app/components/Faq";
 import { InfoCards } from "@/app/components/InfoCards";
