@@ -1,6 +1,7 @@
 import logo from "@/../assets/logo-foco.png";
 import telas from "@/../assets/telas.png";
 import { Faq } from "@/app/components/Faq";
+import HeaderItem from "@/app/components/HeaderItem";
 import { InfoCards } from "@/app/components/InfoCards";
 import { SignInBeta } from "@/app/components/SignInBeta";
 import { Button } from "@/components/ui/button";
@@ -9,8 +10,11 @@ import Header from "@/components/ui/Heder";
 import { navLinksPublic } from "@/lib/constants";
 import Image from "next/image";
 import { Content } from "./components/Content";
+import Form from "@/app/formexemple/Form";
 
 export default function landingPage() {
+
+
   return (
     <div className='lg:w-1/2 lg:mx-auto mx-4'>
       <Header navLinksList={navLinksPublic} />
@@ -41,6 +45,13 @@ export default function landingPage() {
       <InfoCards />
       <SignInBeta />
       <Faq />
+      {/* TODO: adicionar form para a pessoa entrar em contato e dar dicas de como posso fazer o código */}
+      <Form />
+      <div className="bg-fundo rounded-lg p-4 space-y-7">
+
+<HeaderItem title="Contribua conosco" description="Se você é desenvolvedor e gostaria de contribuir com o projeto, fique à vontade para nos enviar suas sugestões e melhorias!" />
+     
+      </div>
       <Footer />
     </div>
   );

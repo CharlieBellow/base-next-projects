@@ -1,5 +1,6 @@
 "use client";
 
+import HeaderItem from "@/app/components/HeaderItem";
 import {
   Accordion,
   AccordionContent,
@@ -8,11 +9,6 @@ import {
 } from "@/components/ui/accordion";
 
 export function Faq() {
-  // TODO: fazer a lista de perguntas para quebrar objeções
-
-  // TODO: monitorar estados separadamente
-
-  // TODO: quando open for true mudar a cor para primaria
 
   const faqList = [
     {
@@ -43,12 +39,7 @@ export function Faq() {
 
   return (
     <div>
-      <div className='flex gap-2 items-center'>
-        <h3 className='md:text-3xl text-sm p-3 rounded-md bg-secundaria font-bold w-fit'>
-          Perguntas Frequentes
-        </h3>
-        <div className='text-md '>Tire suas dúvidas e descubra se a FOCO é para você!</div>
-      </div>
+      <HeaderItem title="Perguntas Frequentes" description="Tire suas dúvidas e descubra se a FOCO é para você!" />
       <div className='flex flex-col gap-4 mt-4 mb-8 w-full items-start justify-baseline'>
         {faqList.map((item, index) => (
           <Accordion
@@ -64,7 +55,8 @@ export function Faq() {
                   <div>{item.question}</div>
                 </div>
               </AccordionTrigger>
-              <AccordionContent className='flex flex-col gap-4 text-balance text-sm lg:text-base'>
+              <AccordionContent
+                className='flex flex-col gap-4 text-balance text-sm lg:text-base'>
                 <div className='flex items-center justify-between border-b-1 border border-black' />
                 <p>{item.answer}</p>
               </AccordionContent>
