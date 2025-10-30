@@ -14,9 +14,6 @@ export default [
     plugins: {
       "@next/next": nextPlugin,
       react: pluginReact,
-      
-
-      
     },
 
     rules: {
@@ -72,12 +69,16 @@ export default [
       "no-console": "warn",
       "react/jsx-no-target-blank": "off",
       "react/prop-types": "off",
-      
     },
 
     settings: {
       react: {
         version: "detect",
+      },
+
+      tailwindcss: {
+        calles: ["className", "cn", "clsx"],
+        config: "tailwind.config.js",
       },
     },
   },

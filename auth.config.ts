@@ -5,6 +5,8 @@ import GitHub from "next-auth/providers/github";
 const useJsonServer =
   process.env.NODE_ENV === "development" && process.env.USE_JSON_SERVER === "true";
 
+  console.log("Using JSON Server adapter:", useJsonServer);
+
 export const authOptions: NextAuthOptions = {
   providers: [
     GitHub({
